@@ -1,33 +1,36 @@
-![MasterHead](https://www.git-tower.com/blog/assets/img/default-post-header@1920w.png)
-<h1 align="center">Hi 👋, I'm Ankur Sahni</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# Hi, I'm Ankur Sahni
 
-<p align="left"><img align="right" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/></p>
+**I build websites and AI automations for small businesses.**
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ankur-sahni&label=Profile%20views&color=0e75b6&style=flat" alt="ankur-sahni" /> </p>
+I make fast, clear websites for local businesses in India. AI coding agents do much of the building, which lets me move quickly and keep costs reasonable for small teams. I handle the parts a client cares about: understanding the business, shaping the content, making the design decisions and checking every page before it goes live.
 
-<p align="left"> <a href="https://twitter.com/sahnitech" target="blank"><img src="https://img.shields.io/twitter/follow/sahnitech?logo=twitter&style=for-the-badge" alt="sahnitech" /></a> </p>
+## What I do
 
-- 🌱 I’m currently learning **Data Engineering, Backend**
+- **Business websites:** mobile-first sites that explain what a business does and turn visitors into enquiries.
+- **AI automations:** (what I'm building now) agents that handle enquiries, follow-ups and routine admin, so owners spend less time on busywork.
+- **From first call to launch:** content, design, build, contact forms, analytics and deployment.
 
-- 💬 Ask me about **React, JavaScript**
+## Recent client work
 
-- ⚡ Fun fact **I love Music**
+### [VIR Integrated Solutions](https://vir-integrated-solutions.vercel.app)
+Website for an IT infrastructure company in Chandigarh and Mohali that provides data centres, networking, security, surveillance and power systems for businesses across North India. It includes animated sections and a contact form that sends enquiries straight to email.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/sahnitech" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sahnitech" height="30" width="40" /></a>
-<a href="https://instagram.com/ankur_sahni" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ankur_sahni" height="30" width="40" /></a>
-</p>
+`Next.js` `TypeScript` `Tailwind CSS` `GSAP` `Resend` `Vercel`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### [Badger Adventures](https://badger-adventures.vercel.app)
+Website for a small-group trekking company in Manali, covering everything from first treks like Bhrigu Lake to Himalayan expeditions such as Friendship Peak and Yunam.
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/ankur-sahni"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ankur-sahni" /></a><a href="https://ko-fi.com/ankur-sahni"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="ankur-sahni" /></a></p><br><br>
+`Next.js` `TypeScript` `Tailwind CSS` `Vercel`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ankur-sahni&show_icons=true&locale=en&layout=compact" alt="ankur-sahni" /></p>
+## How I work
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ankur-sahni&show_icons=true&locale=en" alt="ankur-sahni" /></p>
+I build with **Claude Code**, set up with my own skills, project memory and in-browser testing. The agents write and test the code, while I lead the client conversation, the content and design choices, and the final check before launch.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ankur-sahni&" alt="ankur-sahni" /></p>
+**Tools:** Next.js, React, TypeScript, Tailwind CSS, GSAP, Vercel, Claude Code
+
+## Let's talk
+
+Need a website for your business, or want to save hours each week with AI?
+
+[![Email](https://img.shields.io/badge/Email-ankur.sahni.tech%40gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:ankur.sahni.tech@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankur%20Sahni-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankur-sahni-044134a2/)
