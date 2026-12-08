@@ -1,36 +1,40 @@
-# Hi, I'm Ankur Sahni
+<img src="assets/banner.svg" alt="Ankur Sahni. Websites and AI automations for small businesses." width="100%">
 
-**I build websites and AI automations for small businesses.**
-
-I make fast, clear websites for local businesses in India. AI coding agents do much of the building, which lets me move quickly and keep costs reasonable for small teams. I handle the parts a client cares about: understanding the business, shaping the content, making the design decisions and checking every page before it goes live.
-
-## What I do
-
-- **Business websites:** mobile-first sites that explain what a business does and turn visitors into enquiries.
-- **AI automations:** (what I'm building now) agents that handle enquiries, follow-ups and routine admin, so owners spend less time on busywork.
-- **From first call to launch:** content, design, build, contact forms, analytics and deployment.
+I make fast, clear websites for small businesses in India, and I'm building AI automations that take routine work off their hands. AI coding agents do much of the building, so I can move quickly and keep costs reasonable. I stay close to what the client cares about: their business, their words and how every page looks before it goes live.
 
 ## Recent client work
 
-### [VIR Integrated Solutions](https://vir-integrated-solutions.vercel.app)
-Website for an IT infrastructure company in Chandigarh and Mohali that provides data centres, networking, security, surveillance and power systems for businesses across North India. It includes animated sections and a contact form that sends enquiries straight to email.
-
-`Next.js` `TypeScript` `Tailwind CSS` `GSAP` `Resend` `Vercel`
-
-### [Badger Adventures](https://badger-adventures.vercel.app)
-Website for a small-group trekking company in Manali, covering everything from first treks like Bhrigu Lake to Himalayan expeditions such as Friendship Peak and Yunam.
-
-`Next.js` `TypeScript` `Tailwind CSS` `Vercel`
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vir-integrated-solutions.vercel.app"><img src="assets/vir.png" alt="VIR Integrated Solutions website" width="100%"></a>
+<h3><a href="https://vir-integrated-solutions.vercel.app">VIR Integrated Solutions</a></h3>
+<p>An IT infrastructure company in Chandigarh and Mohali that builds data centres, networks and security systems for businesses across North India. The site has animated sections and a contact form that sends enquiries straight to email.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>GSAP</code> <code>Resend</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://badger-adventures.vercel.app"><img src="assets/badger.png" alt="Badger Adventures website" width="100%"></a>
+<h3><a href="https://badger-adventures.vercel.app">Badger Adventures</a></h3>
+<p>A small-group trekking company in Manali. The site walks visitors from first treks like Bhrigu Lake up to Himalayan expeditions such as Friendship Peak and Yunam.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+</td>
+</tr>
+</table>
 
 ## How I work
 
-I build with **Claude Code**, set up with my own skills, project memory and in-browser testing. The agents write and test the code, while I lead the client conversation, the content and design choices, and the final check before launch.
+<img src="assets/how-i-work.svg" alt="How I work: 1. You tell me about your business. 2. I plan the pages and the words. 3. AI agents build it. 4. I review and test every page. 5. Your site goes live." width="100%">
+
+I build with Claude Code, set up with my own skills, project memory and in-browser testing. The agents write and test the code, while I lead the conversation with you, the content and design choices, and the final check before launch.
 
 **Tools:** Next.js, React, TypeScript, Tailwind CSS, GSAP, Vercel, Claude Code
+
+## Now building
+
+AI automations for small businesses: agents that answer enquiries, follow up with leads and handle routine admin, so owners spend less time on busywork.
 
 ## Let's talk
 
 Need a website for your business, or want to save hours each week with AI?
 
-[![Email](https://img.shields.io/badge/Email-ankur.sahni.tech%40gmail.com-0e75b6?style=flat&logo=gmail&logoColor=white)](mailto:ankur.sahni.tech@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ankur%20Sahni-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankur-sahni-044134a2/)
+<a href="mailto:ankur.sahni.tech@gmail.com"><img src="assets/email.svg" alt="Email ankur.sahni.tech@gmail.com" height="48"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ankur-sahni-044134a2/"><img src="assets/linkedin.svg" alt="Connect on LinkedIn" height="48"></a>
